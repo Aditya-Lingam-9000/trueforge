@@ -9314,7 +9314,7 @@
                 }
               }
             },
-            "description": "Caller lacks READ access to the artifact."
+            "description": "Caller does not have access to this artifact."
           },
           "404": {
             "content": {
@@ -9403,7 +9403,7 @@
                 }
               }
             },
-            "description": "Caller lacks READ access to the artifact."
+            "description": "Caller does not have access to this artifact."
           },
           "404": {
             "content": {
