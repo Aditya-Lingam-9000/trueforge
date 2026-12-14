@@ -9314,7 +9314,7 @@
                 }
               }
             },
-            "description": "Caller is not the artifact creator."
+            "description": "Caller lacks READ access to the artifact."
           },
           "404": {
             "content": {
@@ -9403,7 +9403,7 @@
                 }
               }
             },
-            "description": "Caller is not the artifact creator."
+            "description": "Caller lacks READ access to the artifact."
           },
           "404": {
             "content": {
@@ -9492,7 +9492,7 @@
                 }
               }
             },
-            "description": "Caller is not the artifact creator."
+            "description": "Caller lacks WRITE access to the artifact."
           },
           "404": {
             "content": {
